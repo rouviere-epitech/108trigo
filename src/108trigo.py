@@ -6,12 +6,20 @@ def usage():
         print(f.read())
     exit(0)
 
-def parse_number(input):
-    parts = input.split(' ')
+def parsing():
     array = []
-    for part in parts:
-        array.append(float(part))
-    return array
+    for i in range(2, len(sys.argv)):
+        array.append(float(sys.argv[i]))
+    size = int(math.sqrt(len(array)))
+    matrix = []
+    i = 0
+    for i in range(size):
+        row = []
+        for j in range(size):
+            row.append(array[index])
+            index += 1
+        matrix.append(row)
+    return matrix, size
 
 def factorial(n):
     if (n == 0):
