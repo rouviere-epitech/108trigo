@@ -12,7 +12,7 @@ def parsing():
         array.append(float(sys.argv[i]))
     size = int(math.sqrt(len(array)))
     matrix = []
-    i = 0
+    index = 0
     for i in range(size):
         row = []
         for j in range(size):
