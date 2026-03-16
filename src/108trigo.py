@@ -6,6 +6,13 @@ def usage():
         print(f.read())
     exit(0)
 
+def multiplication_v(ta, tab):
+    res_x = ta[0][0] * tab[0] + ta[0][1] * tab[1] + ta[0][2] * tab[2]
+    res_y = ta[1][0] * tab[0] + ta[1][1] * tab[1] + ta[1][2] * tab[2]
+    res_z = ta[2][0] * tab[0] + ta[2][1] * tab[1] + ta[2][2] * tab[2]
+    res = [res_x, res_y, res_z]
+    return res
+
 def parsing():
     array = []
     for i in range(2, len(sys.argv)):
