@@ -1,7 +1,7 @@
 import math
 import sys
 
-EPSILON = 0.0001
+EPSILON = 0.0000001
 
 def usage():
     with open("README/usage.txt", "r") as file:
@@ -92,7 +92,7 @@ def matrix_sinh(matrix):
 def format_row(row):
     formatted = []
     for value in row:
-        if abs(value) < 0.0005:
+        if abs(value) < 0.0000001:
             value = 0.0
         formatted.append(f"{value:.2f}")
     return "\t".join(formatted)
